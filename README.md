@@ -31,3 +31,8 @@ python -m unittest discover -s tests -v
 ### Dependencies
 - Python 3.10+
 - `numpy`, `scipy`
+
+---
+
+## Development Note
+Includes original Scilab EMF lab scripts and the `1,000`-row IoT encryption dataset alongside **AI-assisted Python simulation and verification scripts** (`QPSK-OFDM`, `400 km` DWDM link budget, Kalman/FFT benchmarks, and 4-bit ALU verifier).
