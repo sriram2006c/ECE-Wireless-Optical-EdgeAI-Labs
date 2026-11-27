@@ -1,0 +1,11 @@
+clc;
+x=input('Enter the value of X=15');
+y=input('Enter the value of y=17');
+z=input('Enter the value of z=22.5');
+r=sqrt(x^2+y^2);
+pi=atand(y/x);
+disp('Cartesian to cylindrical coordinate system of p(r,pi,z)=',[r pi z]);
+r=sqrt(x^2+y^2+z^2);
+theta=acosd(z/r);
+pi=atand(y/x);
+disp('Cartesian to spherical coordinate system of s(r,theta,pi)=',[r theta pi]);

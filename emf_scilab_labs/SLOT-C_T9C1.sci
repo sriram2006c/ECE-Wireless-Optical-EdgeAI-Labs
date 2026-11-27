@@ -1,0 +1,21 @@
+clear;
+clc;
+close;
+omegap = 1000*%pi;
+omegas = 2000*%pi
+delta1_dB = -1;
+delta2_dB = -40;
+delta1 = 10^(delta1_dB/20);
+delta2 = 10^(delta2_dB/20);
+delta = sqrt((1/delta2^2)-1);
+epsilon = sqrt((1/delta1^2)-1);
+num = sqrt((1-delta2^2)) + sqrt(1-(delta2^2*(1+epsilon^2)));
+num = num/(epsilon*delta2);
+den = (omegas/omegap) + sqrt((omegas/omegap)^2 - 1);
+N = log10(num)/log10(den);
+N = ceil(N);
+[pols,Gn] = zpch1(N,epsilon,omegap);
+disp("Filter order N = ");
+disp(N);
+disp("Poles of Chebyshev Type I LPF:");
+disp(pols);
